@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmcrypto.a CMakeFiles/mcrypto.dir/AesCrypto.cpp.o CMakeFiles/mcrypto.dir/Base64.cpp.o CMakeFiles/mcrypto.dir/Hash.cpp.o CMakeFiles/mcrypto.dir/RsaCrypto.cpp.o
+/usr/bin/ranlib libmcrypto.a

@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+enum RequestCode
+{
+    UserLogin = 0;
+    Register = 1;
+    //客户端发送对称密钥
+    AesKeySend = 2;
+    //房间
+    AutoRoom = 3;
+    ManualRoom = 4;
+    SearchRoom = 5;
+    GrabLord = 6;
+    PlayAHand = 7;
+    GameOver = 8;
+    Continue = 9;
+    LeaveRoom = 10;
+    GoodBye = 11;
+};
+
+enum ResponseCode
+{
+    LoginOk = 0;
+    RegisterOk = 1;
+    //服务器发送公钥
+    RsaKeySend = 2;
+    //对称密钥校验成功
+    AesVerityOk = 3;
+    Failed = 4;
+    //房间
+    JoinRoomOk = 5;
+    StartGame = 6;      //已经开始游戏了
+    SearchRoomOk = 7;
+    DealCards = 8;
+    OtherGrabLord = 9;
+    OtherPlayHand = 10;
+    OtherLeaveRoom = 11;
+};
+
+message Information
+{
+    string userName = 1;
+    string data1 = 2;
+    string data2 = 3;
+    string data3 = 4;
+    RequestCode request = 5;
+    ResponseCode response = 6;
+    string roomName = 7;
+}
